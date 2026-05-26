@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="api.css">
+</head>
+<body>
+ 
+
+    <div class="login" id="telaLogin">
+
+        <h2>Login</h2>
+
+        <input type="text" id="usuario" placeholder="Usuário">
+
+        <input type="password" id="senha" placeholder="Senha">
+
+        <button onclick="fazerLogin()">
+            Entrar
+        </button>
+
+    </div>
+
+
+    <div class="carrinho">
+
+        <h2>Carrinho</h2>
+
+        <ul id="listaCarrinho"></ul>
+
+        <button onclick="finalizarCompra()">
+            Finalizar Compra
+        </button>
+
+    </div>
+
+
+    <div id="produtos"></div>
+
+
+    <script src="api.js"></script>
+
+</body>
+</html>
